@@ -15,7 +15,7 @@
 * guest times
 * guest rates
 * caddies required
-1. Allow users to add course pictures
+2. Allow users to add course pictures
 
 ### Core Functionality
 
