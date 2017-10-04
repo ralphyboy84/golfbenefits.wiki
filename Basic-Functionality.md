@@ -12,6 +12,9 @@
 ### Course Info
 
 1. Allow users to add/edit/update course information
+* guest times
+* guest rates
+* caddies required
 1. Allow users to add course pictures
 
 ### Core Functionality
