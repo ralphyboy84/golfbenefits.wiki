@@ -16,11 +16,11 @@
 
 ### Core Functionality
 
-Allow users to search for a course
-Show all members for that course
-Show availability for that course
-Allow members to message each other within the application
-Allow members to arrange a date and time
-Allow members to leave feedback after completion
-Allow members to rate each other after completion
+1. Allow users to search for a course
+1. Show all members for that course
+1. Show availability for that course
+1. Allow members to message each other within the application
+1. Allow members to arrange a date and time
+1. Allow members to leave feedback after completion
+1. Allow members to rate each other after completion
 
